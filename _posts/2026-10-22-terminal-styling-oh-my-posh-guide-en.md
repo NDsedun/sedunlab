@@ -276,3 +276,7 @@ source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 Customizing your command-line environment isn't mere eye candy. Having instantaneous clarity on dirty Git trees, Python virtual environments, container contexts, and task runtimes reduces mental fatigue and prevents costly mistakes.
 
 Oh My Posh provides that superpower in seconds across any platform you touch. Pick your favorite theme, dial in your font, and make your terminal an inspiring place to build!
+
+> [!TIP]
+> **Ready to level up the rest of your terminal stack?**  
+> Continue with our deep dive on [Ghostty + Zellij vs tmux: Building the Ultimate GPU Terminal & Rust Workspace](/posts/ghostty-zellij-vs-tmux-modern-terminal-guide-en/) and our [Modern Linux CLI Tools Upgrade (`eza`, `bat`, `ripgrep`, `zoxide`)](/posts/modern-cli-tools-linux-upgrade-en/).
