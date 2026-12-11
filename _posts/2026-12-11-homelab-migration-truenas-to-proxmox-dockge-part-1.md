@@ -13,7 +13,7 @@ alt_lang_url: /posts/homelab-migration-truenas-to-proxmox-dockge-part-1-en/
 
 ---
 
-Нещодавно в [статті про архітектурний аудит Homelab](/posts/homelab-separation-truenas-proxmox-minipc-guide/) ми тільки планували відокремити обчислення від старого TrueNAS і тестували Proxmox у Hyper-V. Час теорії закінчився — **міграція офіційно відбулася!**
+Нещодавно в [статті про архітектурний аудит Homelab](/posts/homelab-separation-truenas-proxmox-minipc-guide/) ми тільки планували відокремити сервіси від старого TrueNAS і тестували Proxmox у Hyper-V. Час теорії закінчився — **міграція офіційно відбулася!**
 
 На робочому столі оселився 1-літровий корпоративний міні-ПК **HP EliteDesk 800 G4** (`Intel Core i5-8500`, 6 ядер, UHD Graphics 630), на нього став свіжий **Proxmox VE 9**, і всі 15+ сервісів, медіабібліотек та Docker-стеків переїхали з TrueNAS у нову дворівневу архітектуру.
 
