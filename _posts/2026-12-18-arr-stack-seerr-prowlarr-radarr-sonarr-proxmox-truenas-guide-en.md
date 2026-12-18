@@ -203,4 +203,4 @@ To reach `Seerr` cleanly from your phone on the go, route **`requests.home.examp
 
 ## Wrapping Up
 
-The complete **`Seerr + Prowlarr + Radarr + Sonarr`** stack deploys cleanly in Dockge in ten minutes, uses under 750 MB RAM, avoids gigabit LAN copy loops thanks to a single `/data` ZFS mount, and plugs directly into hardware-accelerated `Jellyfin`. Requesting and organizing media for the whole household truly becomes a one-tap experience! 🎬🍿
+The complete **`Seerr + Prowlarr + Radarr + Sonarr`** stack deploys cleanly in Dockge in ten minutes, uses under 750 MB RAM, avoids gigabit LAN copy loops thanks to a single `/data` ZFS mount, and plugs directly into hardware-accelerated `Jellyfin`. Requesting and organizing media for the whole household truly becomes a one-tap experience!
